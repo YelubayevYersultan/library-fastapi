@@ -21,11 +21,10 @@ A robust Backend API for managing a library's books and authors. Built with **Fa
 
 ## 📦 Installation & Setup
 
-1.  **Clone the repository**:
-    ```bash
-    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-    cd your-repo-name
-    ```
+1. **Clone the repository**:
+   ```bash
+   git clone [https://github.com/YelubayevYersultan/library-fastapi.git](https://github.com/YelubayevYersultan/library-fastapi.git)
+   cd library-fastapi
 
 2.  **Set up environment variables**:
     Create a `.env` file in the root directory (refer to `.env.example`):
